@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.mat
+*.npy
+*.npz
+*.pgm
+*.zip
+*.csv
+.venv/
+.DS_Store
+data/
+embedded.py
+.story/
+!timings.csv
