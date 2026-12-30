@@ -1,0 +1,23 @@
+Primary: 5 gallery and 5 probe images per identity
+pixel  top1=175/200 top5=187/200 right2=166/200 parameter_bytes=3277600 label_bytes=320
+tiny standalone bytes including weights 5436
+tiny   top1=187/200 top5=198/200 right2=174/200 parameter_bytes=5120 label_bytes=320
+fast   top1=199/200 top5=200/200 right2=195/200 parameter_bytes=81920 label_bytes=320
+dual   top1=200/200 top5=200/200 right2=200/200 parameter_bytes=209920 label_bytes=320
+Secondary: 9 gallery and 1 probe image per identity, 10 folds
+pixel  top1=380/400 folds=[39, 38, 39, 39, 39, 37, 38, 38, 37, 36]
+tiny   top1=390/400 folds=[40, 40, 38, 40, 40, 37, 39, 40, 38, 38]
+fast   top1=400/400 folds=[40, 40, 40, 40, 40, 40, 40, 40, 40, 40]
+dual   top1=400/400 folds=[40, 40, 40, 40, 40, 40, 40, 40, 40, 40]
+pixel  batch= 0 n=  21 p50_us=482.080 p95_us=582.290 crops_per_s=0
+pixel  batch= 1 n=4000 p50_us=11.167 p95_us=15.086 crops_per_s=89550
+pixel  batch=64 n= 250 p50_us=218.830 p95_us=340.187 crops_per_s=292464
+tiny   batch= 0 n=  21 p50_us=7769.800 p95_us=8497.800 crops_per_s=0
+tiny   batch= 1 n=4000 p50_us=6.875 p95_us=8.167 crops_per_s=145455
+tiny   batch=64 n= 250 p50_us=107.020 p95_us=165.858 crops_per_s=598019
+fast   batch= 0 n=  21 p50_us=24715.000 p95_us=29594.000 crops_per_s=0
+fast   batch= 1 n=4000 p50_us=20.416 p95_us=58.593 crops_per_s=48981
+fast   batch=64 n= 250 p50_us=505.335 p95_us=757.395 crops_per_s=126649
+dual   batch= 0 n=  21 p50_us=79852.000 p95_us=94428.000 crops_per_s=0
+dual   batch= 1 n=4000 p50_us=54.083 p95_us=78.592 crops_per_s=18490
+dual   batch=64 n= 250 p50_us=2116.400 p95_us=2651.105 crops_per_s=30240
